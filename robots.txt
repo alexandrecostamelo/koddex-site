@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.koddex.com.br/sitemap.xml
